@@ -6,6 +6,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://yeonnam-massage-note.shirts-mapo-star.xyz/posts.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://yeonnam-massage-note.shirts-mapo-star.xyz/posts/checklist-001-1hjz4p9.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -52,11 +57,6 @@
   </url>
   <url>
     <loc>https://yeonnam-massage-note.shirts-mapo-star.xyz/posts/myth-002-1hjz4p9.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://yeonnam-massage-note.shirts-mapo-star.xyz/posts.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
