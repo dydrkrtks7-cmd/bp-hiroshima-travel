@@ -3,4 +3,3 @@ Allow: /
 
 Sitemap: https://yeonnam-massage-note.shirts-mapo-star.xyz/sitemap.xml
 Sitemap: https://yeonnam-massage-note.shirts-mapo-star.xyz/sitemap-pages.xml
-
